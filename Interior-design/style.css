@@ -1,0 +1,29 @@
+ .section2-text{
+    z-index: 1;
+}
+.section2-text-1{
+    color: white;
+}
+.section2-text-2{
+        color: rgb(254, 204, 42);
+}
+.section2-form-content{
+    width: 500px;
+        z-index: 1;
+
+}
+.section4bg{
+    background-color: #63ab8c;
+    background-color: aquamarine;
+}
+ .section4bg{
+            background-color: #5ba585;
+            color: white;
+        }
+        .image-container img{
+                transition: transform 0.3s ease; /* Smooth effect */
+
+        }
+         .image-container img:hover {
+    transform: scale(1.2); /* Zoom effect */
+  }
